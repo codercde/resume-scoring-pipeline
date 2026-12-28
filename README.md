@@ -76,13 +76,13 @@ flowchart TD
 
 ### Axis 1: Engineering Signal (`0–100`)
 
-| Pillar | Max Points | What It Measures |
+| Category | Max | What It Checks |
 | :--- | :---: | :--- |
-| **Technical Complexity & Depth** | `30` | Top-heavy `50/35/15` project average (`50` Proof + `50` Complexity). Rewards modern stacks (`Next.js`, `FastAPI`, `Go`, `Rust`, `Postgres`, `Redis`, `Docker`, `K8s`, `RAG/LLM`). Experienced candidates with no personal projects scale from Ownership Scope (up to `24/30`). |
-| **Claim Verifiability & Anti-Fluff** | `25` | Mechanism + quantified metric density (`%`, `ms`, `req/s`, `users`), minus penalties for vague verbs (`"worked on"`, `"helped with"`) and orphan skills. |
-| **Ownership & Execution Scope** | `25` | **Max-Track** across Work/Internships, Open Source (merged PRs + external-org repos + OSS bullets), and Shipped Products. |
-| **Signal-to-Noise & Scannability** | `20` | Clean 1-page density, presence of verification links, and absence of excessive Tier-3 MOOC padding or orphan skills. |
-| **Global Bonus Pool** | `+7` | Capped bonus across Experience Synergy, CP/GATE/Hackathon Spikes, 3-Tier Certificates, and GitHub Credibility. |
+| **Projects & Tech Depth** | `30` | Top 3 projects (`50/35/15` weight), modern tech stack bonus, and live GitHub proof *(experience-only resumes scale up to `24/30`)* |
+| **Impact & Anti-Fluff** | `25` | Real engineering mechanisms + quantified metrics (`%`, `ms`, `users`), minus vague verbs and unbacked skills |
+| **Ownership & Open Source** | `25` | Strongest track across **Work/Internships**, **Open Source** (PRs & external-org repos), and **Live Shipped Products** |
+| **Resume Clarity** | `20` | Clean 1-page structure, clickable verification links, and minimal skill/certificate padding |
+| **Bonus Spikes** | `+7` | Extra credit for LeetCode/Codeforces ratings, GATE percentiles, hackathon wins, and pro certifications |
 
 ### Red-Flag Penalties (Deductions)
 
