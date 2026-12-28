@@ -100,6 +100,14 @@ flowchart TD
 | Broken live demo URL (`broken_live_url`) | `-1.5` |
 | Unlinked project with no public GitHub & no live demo URL | Proof capped at `28 / 50` |
 
+### 3-Tier Certificate Filter
+
+| Tier | Examples | Score Impact |
+| :--- | :--- | :---: |
+| **Tier 1 (Pro)** | AWS Solutions Architect / Developer / SysOps / DevOps, CKA/CKAD/CKS, OSCP, GCP Professional, Azure Architect, Terraform Associate | `+3.0` each (max `+4.0`) |
+| **Tier 2 (Foundational)** | AWS Cloud Practitioner, AZ-900, AI-900, DP-900, GCP Digital Leader | `+1.5` each |
+| **Tier 3 (MOOC / Noise)** | Udemy, Coursera, Bootcamps, Workshops, Participation certificates | `0` pts (`-2.5` Signal-to-Noise if `>= 3`) |
+
 ### Axis 2: Target Role Fit (`0–100`)
 - **Archetype Mode:** `80%` Engineering Signal + `20%` role keyword alignment (`general_swe`, `early_stage_startup`, `big_tech`, `systems_infra`).
 - **Job Description Mode (`--jd`):** `55%` Engineering Signal + `45%` JD term coverage.
