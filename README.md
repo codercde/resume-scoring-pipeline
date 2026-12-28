@@ -62,6 +62,18 @@ flowchart LR
 
 ## Scoring Breakdown
 
+```mermaid
+flowchart TD
+    P1["Technical Complexity & Depth<br/>(0 - 30 pts)"] --> BASE["Base Score (0 - 100)"]
+    P2["Claim Verifiability & Anti-Fluff<br/>(0 - 25 pts)"] --> BASE
+    P3["Ownership & Execution Scope<br/>(0 - 25 pts)"] --> BASE
+    P4["Signal-to-Noise & Scannability<br/>(0 - 20 pts)"] --> BASE
+    BON["Global Bonus Pool<br/>(Capped at +7 pts)"] --> SIG["Engineering Signal (0 - 100)"]
+    PEN["Red-Flag Penalties<br/>(-1.5 to -16+ pts)"] --> SIG
+    BASE --> SIG
+    SIG --> FIT["Target Role Fit (0 - 100)<br/>(80% Signal + 20% Role / 55% + 45% JD)"]
+```
+
 ### Axis 1: Engineering Signal (`0–100`)
 
 | Pillar | Max Points | What It Measures |
