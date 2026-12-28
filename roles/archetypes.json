@@ -1,0 +1,30 @@
+{
+  "general_swe": {
+    "label": "General SWE / Full-Stack",
+    "focus_keywords": ["api", "database", "docker", "testing", "ci/cd", "typescript", "python", "go", "react", "sql"],
+    "cp_weight_boost": 1.0,
+    "hackathon_weight_boost": 1.0,
+    "oss_weight_boost": 1.0
+  },
+  "early_stage_startup": {
+    "label": "Early-Stage Startup (0 to 1)",
+    "focus_keywords": ["shipped", "users", "deployment", "full-stack", "end-to-end", "mvp", "webhook", "stripe", "razorpay", "auth", "nextjs", "postgres"],
+    "cp_weight_boost": 0.85,
+    "hackathon_weight_boost": 1.25,
+    "oss_weight_boost": 1.0
+  },
+  "big_tech": {
+    "label": "Big Tech / Scale",
+    "focus_keywords": ["latency", "throughput", "distributed", "cache", "redis", "kafka", "testing", "ci", "scale", "concurrency", "microservices", "monitoring"],
+    "cp_weight_boost": 1.25,
+    "hackathon_weight_boost": 0.9,
+    "oss_weight_boost": 1.0
+  },
+  "systems_infra": {
+    "label": "Systems / Core Infra",
+    "focus_keywords": ["linux", "kernel", "c", "c++", "rust", "go", "ebpf", "prometheus", "grafana", "kubernetes", "storage", "protocol", "profiling", "gdb", "valgrind", "observability"],
+    "cp_weight_boost": 1.05,
+    "hackathon_weight_boost": 0.85,
+    "oss_weight_boost": 1.25
+  }
+}
