@@ -87,23 +87,27 @@ flowchart TD
 <details>
 <summary><strong>Click to expand: Full Engineering Signal Scoring Formula</strong></summary>
 
-1. **Projects & Tech Depth (`0–30 pts`):**
-   - Each project is scored out of `100` (`50` Proof + `50` Complexity).
-   - **Proof (`0–50`):** Authorship commit share (`0–15`), claimed-vs-manifest stack match (`0–12`), commit & active-day iteration (`0–10`), and hygiene (`0–13`: tests, CI, Docker, README, live URL).
-   - **Complexity (`0–50`):** Tier 1 (`40–50`), Tier 2 (`26–39`), Tier 3 (`18`), Tier 4 (`8`), plus up to `+5.0` for verified modern stacks (`Next.js`, `FastAPI`, `Go`, `Rust`, `PostgreSQL`, `Redis`, `Docker`, `K8s`, `RAG/LLM`, `gRPC`).
-   - **Aggregation:** Top 3 projects weighted `50% / 35% / 15%` (`60% / 40%` for 2 projects). Experienced engineers with `0` personal projects scale up to `24 / 30` from Ownership Scope.
-2. **Impact & Anti-Fluff (`0–25 pts`):**
-   - `7.0` base + up to `18.0` for mechanism + metric density across Experience and Project bullets.
-   - Deducts `-1.0` per vague passive verb (up to `-5.0`) and `-0.5` per orphan skill beyond 3 (up to `-4.0`).
-3. **Ownership & Open Source (`0–25 pts`):**
-   - **Max-Track** picks the highest score among:
-     - **Work / Internships (`0–25`):** `6.0` base per role + `1.4 × mechanisms` + `1.5 × metrics` (capped at `12.5` per role).
-     - **Open Source (`0–25`):** Merged upstream PRs (`+9`), external-org non-fork repos (`+12`), and OSS bullets (`+4` each, up to `+12`).
-     - **Shipped Products (`0–25`):** `+12` per live deployed product scoring `>= 70/100`.
-4. **Resume Clarity (`0–20 pts`):**
-   - Starts at `20.0`; deducts for `> 1` page with `< 3` experiences (`-4`), word count `> 850` (`-3`) or `< 180` (`-4`), `>= 3` Tier-3 MOOCs (`-2.5`), `>= 3` orphan skills (`-2.0`), or zero links (`-2.0`).
-5. **Bonus Spikes (Capped at `+7.0 pts`):**
-   - Combines Experience Synergy (`+3` to `+5`), CP/GATE/Hackathon Spikes, 3-Tier Certificates (`+1.5` to `+4`), and GitHub Credibility (`+1` to `+5`).
+#### 1. Projects & Tech Depth (`0–30 pts`)
+Each project is scored out of **100** (`50` Proof + `50` Complexity):
+- **Proof (`0–50`):** Authorship commit share (`0–15`), claimed-vs-manifest stack match (`0–12`), commit & active-day iteration (`0–10`), and hygiene (`0–13`: tests, CI, Docker, README, live URL).
+- **Complexity (`0–50`):** Tier 1 (`40–50`), Tier 2 (`26–39`), Tier 3 (`18`), Tier 4 (`8`), plus up to `+5.0` for verified modern stacks (`Next.js`, `FastAPI`, `Go`, `Rust`, `PostgreSQL`, `Redis`, `Docker`, `K8s`, `RAG/LLM`, `gRPC`).
+- **Aggregation:** Top 3 projects weighted `50% / 35% / 15%` (`60% / 40%` for 2 projects). Experienced engineers with `0` personal projects scale up to `24 / 30` from Ownership Scope.
+
+#### 2. Impact & Anti-Fluff (`0–25 pts`)
+- `7.0` base + up to `18.0` for mechanism + metric density across Experience and Project bullets.
+- Deducts `-1.0` per vague passive verb (up to `-5.0`) and `-0.5` per orphan skill beyond 3 (up to `-4.0`).
+
+#### 3. Ownership & Open Source (`0–25 pts`)
+**Max-Track** picks the highest score among:
+- **Work / Internships (`0–25`):** `6.0` base per role + `1.4 × mechanisms` + `1.5 × metrics` (capped at `12.5` per role).
+- **Open Source (`0–25`):** Merged upstream PRs (`+9`), external-org non-fork repos (`+12`), and OSS bullets (`+4` each, up to `+12`).
+- **Shipped Products (`0–25`):** `+12` per live deployed product scoring `>= 70/100`.
+
+#### 4. Resume Clarity (`0–20 pts`)
+- Starts at `20.0`; deducts for `> 1` page with `< 3` experiences (`-4`), word count `> 850` (`-3`) or `< 180` (`-4`), `>= 3` Tier-3 MOOCs (`-2.5`), `>= 3` orphan skills (`-2.0`), or zero links (`-2.0`).
+
+#### 5. Bonus Spikes (Capped at `+7.0 pts`)
+- Combines Experience Synergy (`+3` to `+5`), CP/GATE/Hackathon Spikes, 3-Tier Certificates (`+1.5` to `+4`), and GitHub Credibility (`+1` to `+5`).
 
 </details>
 
