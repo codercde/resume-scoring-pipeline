@@ -34,6 +34,17 @@ GEMINI_API_KEY=your_optional_gemini_key
 
 ## How It Works (4-Stage Pipeline)
 
+```mermaid
+flowchart LR
+    A["PDF Resume<br/>(Text + /URI Links)"] --> B["1. Coordinate PDF Parser<br/>(Sections, Stack, Handles)"]
+    B --> C["2. Live Verifiers"]
+    C --> C1["GitHub GraphQL/REST<br/>(Commits, Manifests, Clones)"]
+    C --> C2["OSS PRs & External Orgs<br/>(Merged PRs, Org Repos)"]
+    C --> C3["LeetCode & Codeforces<br/>(Ratings, Contests, Badges)"]
+    C1 & C2 & C3 --> D["3. Deterministic Scoring<br/>(Signal + Role Fit - Penalties)"]
+    D --> E["4. Recruiter X-Ray<br/>(& Shortlist Delta Fixes)"]
+```
+
 1. **Coordinate-Aware PDF Parsing (`engine/pdf_parser.py`)**
    - Extracts text, page count, and clickable `/URI` link annotations mapped by page & Y-coordinate to each project block.
    - Splits content into `Skills`, `Experience`, `Projects`, `Open Source`, `Achievements`, `Certifications`, and `Education`.
